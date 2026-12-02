@@ -90,7 +90,7 @@ Apryse SDK, which renders PDF pages.
 The package brings in the Apryse SDK for you. In a `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/PageSuite/psreader-swift-package.git", exact: "26.9.0")
+.package(url: "https://github.com/PageSuite/psreader-swift-package.git", exact: "26.10.0")
 
 // In your target's dependencies:
 .product(name: "PSReaderSDK", package: "psreader-swift-package")
@@ -113,7 +113,7 @@ target 'YourApp' do
 
   pod 'PDFTron', podspec: 'https://www.pdftron.com/downloads/ios/cocoapods/xcframeworks/pdftron/11.5.0.85515.podspec'
   pod 'PDFTronTools', podspec: 'https://www.pdftron.com/downloads/ios/cocoapods/xcframeworks/pdftron-tools/11.5.0.85515.podspec'
-  pod 'PSReaderUI2', '26.9.0'
+  pod 'PSReaderUI2', '26.10.0'
 end
 
 post_install do |installer|

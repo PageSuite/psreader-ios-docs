@@ -35,7 +35,7 @@ Building your own reader screen? See [Hosting the Reader](/documentation/PSReade
 
 **iPhone:**
 
-![The prebuilt reader showing a classic PDF edition, with callouts naming the navigation bar items.](images/com.pagesuite.PSReader/reader-classic-pdf-annotated@2x.png)
+![The prebuilt reader showing a classic PDF edition, with callouts naming the navigation bar items.](images/com.pagesuite.PSReader/reader-classic-pdf-annotated~dark@2x.png)
 
 **iPad:**
 
@@ -146,11 +146,11 @@ switches between pages and articles.
 
 **iPhone:**
 
-![The reader's content browser listing sections, pages, and articles, with callouts for each part.](images/com.pagesuite.PSReader/reader-content-browser-annotated@2x.png)
+![The reader's content browser listing sections, pages, and articles, with callouts for each part.](images/com.pagesuite.PSReader/reader-content-browser-annotated~dark@2x.png)
 
 **iPad:**
 
-![The reader's content browser listing sections, pages, and articles, with callouts for each part.](images/com.pagesuite.PSReader/reader-content-browser-ipad-annotated~dark@2x.png)
+![The reader's content browser listing sections, pages, and articles, with callouts for each part.](images/com.pagesuite.PSReader/reader-content-browser-ipad-annotated@2x.png)
 
 [`ReaderBrowserConfiguration`](/documentation/PSReader/ReaderBrowserConfiguration), at [`contentBrowser`](/documentation/PSReader/ReaderConfiguration/contentBrowser),
 sets its fonts and colors. Each section is drawn in the color the
@@ -171,7 +171,7 @@ While an edition loads, the splash screen shows its cover thumbnail, the
 edition’s name and date, progress, and your logo if you supply one. If
 loading fails, it shows an error the user can tap to retry.
 
-![The splash screen shown while an edition opens, with callouts for the cover thumbnail, edition labels, and progress.](images/com.pagesuite.PSReader/reader-splash-annotated@2x.png)
+![The splash screen shown while an edition opens, with callouts for the cover thumbnail, edition labels, and progress.](images/com.pagesuite.PSReader/reader-splash-annotated~dark@2x.png)
 
 [`ReaderSplashConfiguration`](/documentation/PSReader/ReaderSplashConfiguration), at [`splashScreen`](/documentation/PSReader/ReaderConfiguration/splashScreen),
 styles the labels, progress bar, and error, and sets how the thumbnail
@@ -188,6 +188,24 @@ struct BrandAssets: AssetDelegate {
 }
 ```
 
+## Navigation Bar Buttons
+
+Set [`pageToolbarItems`](/documentation/PSReader/ReaderConfiguration/pageToolbarItems) and
+[`articleToolbarItems`](/documentation/PSReader/ReaderConfiguration/articleToolbarItems) to choose, order, hide and
+re-icon the buttons of the navigation bars. Each bar shows only the kinds it
+supports:
+
+|Bar                                         |Kinds                                                                                                                                                                                                                                                                                                                                                                                                     |
+|--------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|Legacy replica reader, pages                |``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/doublePage``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/bookmark``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/share``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/print``|
+|Legacy replica reader, articles             |``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/textSize``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/bookmark``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/share``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/print``  |
+|Feed and replica readers, pages and articles|``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/listen``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/share``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/bookmark``, ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem/Kind-swift.enum/settings`` |
+
+The legacy replica reader’s article bar also applies to bookmarked replica
+articles. The bookmarks feed and replica readers keep their built-in buttons. The feed and
+replica readers have one bar for pages and articles, so articles follow the
+page order for buttons both lists share.
+
 ## The Settings Menu
 
 The Settings button opens a menu of the user’s reading preferences:
@@ -200,18 +218,31 @@ The Settings button opens a menu of the user’s reading preferences:
 |Reader Settings: fit to width                      |Always                                                                                                              |``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/pdfLayoutModeDefault`` sets the default                                 |
 |Reader Settings: double page mode                  |``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/isDoublePageEnabled``                   |                                                                                                                                                    |
 |Reader Settings: show content browser on first load|``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/isShowContentBrowserOnFirstLoadEnabled``|``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/showContentBrowserOnFirstLoadDefault`` sets the default                 |
+|Reader Settings: open editions on last viewed page |``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/isOpenOnLastViewedPageEnabled``         |``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/openOnLastViewedPageDefault`` sets the default                          |
 |Data Settings: download rows                       |Each row’s own property                                                                                             |<doc://com.pagesuite.PSReader/documentation/PSReader/Downloads-and-Offline-Reading#Download-Settings-in-the-Prebuilt-Reader>                        |
 |Get to know your reader                            |The onboarding walkthrough is on                                                                                    |``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderOnboardingConfiguration/isSettingsMenuItemEnabled``                                     |
 |Your rows                                          |You add them                                                                                                        |``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/additionalItems``                                                       |
 
-![The reader's settings menu, with a callout on a custom row added with a settings menu item.](images/com.pagesuite.PSReader/reader-settings-menu-annotated@2x.png)
+![The reader's settings menu, with a callout on a custom row added with a settings menu item.](images/com.pagesuite.PSReader/reader-settings-menu-annotated~dark@2x.png)
+
+To change the order of the built-in rows, set
+[`menuOrder`](/documentation/PSReader/SettingsConfiguration/menuOrder): on each screen (the menu, Reader
+Settings and Data Settings) listed rows come first, and rows you leave out
+follow in their default order. To remove rows, add them to
+[`hiddenMenuItems`](/documentation/PSReader/SettingsConfiguration/hiddenMenuItems); a screen with every row hidden
+loses its row in the menu. Neither adds a row that wouldn’t otherwise show,
+and your own rows always come last. Unlike the properties above, hiding a
+row this way keeps what it controls working with its saved or default value.
 
 The user’s choices are saved on the device and shared by every prebuilt
-reader; the defaults apply until the user changes a setting. Hiding the
-double page row or the content browser row also turns off what it
-controls: no double-page spreads, or no content browser on first load.
-Hiding the mobile data row only hides it; downloads over cellular stay
-allowed unless the user turned them off earlier.
+reader; the defaults apply until the user changes a setting. Turning off
+[`isDoublePageEnabled`](/documentation/PSReader/SettingsConfiguration/isDoublePageEnabled),
+[`isShowContentBrowserOnFirstLoadEnabled`](/documentation/PSReader/SettingsConfiguration/isShowContentBrowserOnFirstLoadEnabled) or
+[`isOpenOnLastViewedPageEnabled`](/documentation/PSReader/SettingsConfiguration/isOpenOnLastViewedPageEnabled) also turns off what
+the row controls: no double-page spreads, no content browser on first load,
+or every edition opening on its first page. Turning off
+[`isAllowCelluarDownloadEnabled`](/documentation/PSReader/SettingsConfiguration/isAllowCelluarDownloadEnabled) only hides its row;
+downloads over cellular stay allowed unless the user turned them off earlier.
 
 Data Settings holds the download rows: download while reading, mobile
 data downloads, clearing edition data, and deleting old editions. The
@@ -283,6 +314,58 @@ let carousel = CarouselViewController(
 supplies, such as the `readerConfig` you give an
 [`ApplicationSearchDelegate`](/documentation/PSReader/ApplicationSearchDelegate).
 
+## Closing an Article
+
+Closing an article returns to the page it was opened from, such as a
+story’s continuation on a later page. After swiping to another article,
+closing goes to the page that article starts on. To return to the page
+the reader was on before opening an article, even after swiping, set
+[`articleCloseDestination`](/documentation/PSReader/ReaderConfiguration/articleCloseDestination):
+
+```swift
+var readerConfig = ReaderConfiguration(globalConfig: globalConfig)
+readerConfig.articleCloseDestination = .openingPage
+```
+
+The legacy replica reader always returns to the page the article starts
+on.
+
+## Article Dates
+
+Templated pages can show the date each article was created, in the format
+chosen in the PageSuite portal, which the reader reads from
+[`remoteConfig`](/documentation/PSReader/GlobalConfiguration/remoteConfig). To choose the format in code
+instead, set [`articleDateFormat`](/documentation/PSReader/ReaderConfiguration/articleDateFormat):
+
+```swift
+var readerConfig = ReaderConfiguration(globalConfig: globalConfig)
+readerConfig.articleDateFormat = "{DATE:d MMM yyyy}"
+```
+
+Your format is used ahead of the portal’s. With neither, the reader shows
+the date in the locale’s medium style, such as “Sep 22, 2026”. For the
+tokens a format can use, see
+[Formatting Article Dates](/documentation/PSReader/Hosting-the-Reader#Formatting-Article-Dates).
+
+## Theme Fonts in Templates
+
+Templated pages can use the theme fonts set in the PageSuite portal,
+which the reader reads from [`remoteConfig`](/documentation/PSReader/GlobalConfiguration/remoteConfig). To name
+the fonts in code instead, set
+[`primaryFontFamilyName`](/documentation/PSReader/ReaderConfiguration/primaryFontFamilyName) and
+[`secondaryFontFamilyName`](/documentation/PSReader/ReaderConfiguration/secondaryFontFamilyName):
+
+```swift
+var readerConfig = ReaderConfiguration(globalConfig: globalConfig)
+readerConfig.primaryFontFamilyName = "Merriweather"
+readerConfig.secondaryFontFamilyName = "Lato"
+```
+
+Your names are used ahead of the portal’s. They are separate from
+[`primaryFont`](/documentation/PSReader/ReaderConfiguration/primaryFont) and
+[`secondaryFont`](/documentation/PSReader/ReaderConfiguration/secondaryFont), which style the reader’s own
+interface. See [Using Your Fonts in Templates](/documentation/PSReader/Hosting-the-Reader#Using-Your-Fonts-in-Templates).
+
 ## Tracking What Users Read
 
 To know which editions users open and what they read, subscribe to the
@@ -292,21 +375,20 @@ when an edition opens, then a page view for every page. See
 
 ## Replica Editions
 
-> Replica: Editions on the legacy replica system can open in a different
-> reader. ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/useLegacyReplicaReader`` chooses: `true`,
-> the default for now, opens the legacy replica reader, with its own
-> navigation bar and icons; `false` opens the modern reader described on
-> this page, so they match editions on the current system. The legacy
-> reader is configured through ``doc://com.pagesuite.PSReader/documentation/PSReader/LegacyReaderConfiguration``, at
-> ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/legacyReader``: its navigation bar buttons, share
-> text templates, and status bar. Its icons come from
+> Replica: Replica editions open in the modern replica reader, which
+> shares this reader’s navigation bar, settings menu, and delegates, so
+> the two look and behave alike. To open them in the legacy replica
+> reader instead, set ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/useLegacyReplicaReader`` to
+> `true`. That reader has its own navigation bar and icons. Set its bar
+> buttons, share templates, and status bar in
+> ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/legacyReader``, and its icons with
 > ``doc://com.pagesuite.PSReader/documentation/PSReader/AssetDelegate/legacyImageResource(for:)``. It doesn’t show
 > ``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/additionalItems``. See <doc://com.pagesuite.PSReader/documentation/PSReader/Edition-Platforms>.
 
-> Replica: ``doc://com.pagesuite.PSReader/documentation/PSReader/NavigationDelegate``, at
-> ``doc://com.pagesuite.PSReader/documentation/PSReader/GlobalConfiguration/navigationDelegate``, reports replica editions
-> only. ``doc://com.pagesuite.PSReader/documentation/PSReader/NavigationDelegate/willPresentReplicaReader()`` is called before
-> a replica edition opens from an archive, in either reader, and
+> Replica: ``doc://com.pagesuite.PSReader/documentation/PSReader/NavigationDelegate``, set at
+> ``doc://com.pagesuite.PSReader/documentation/PSReader/GlobalConfiguration/navigationDelegate``, hears about replica editions
+> only. It gets ``doc://com.pagesuite.PSReader/documentation/PSReader/NavigationDelegate/willPresentReplicaReader()`` before a
+> replica edition opens from an archive, whichever reader opens it, and
 > ``doc://com.pagesuite.PSReader/documentation/PSReader/NavigationDelegate/willDismissReplicaReader()`` when the legacy
 > replica reader closes.
 
@@ -336,6 +418,14 @@ Configuration object for the reader’s onboarding walkthrough.
 
 Configuration object used to customize the appearance of the reader content browser.
 
+### Navigation Bar Buttons
+
+[`ReaderToolbarItem`](/documentation/PSReader/ReaderToolbarItem)
+
+One button of a reader navigation bar, for [`pageToolbarItems`](/documentation/PSReader/ReaderConfiguration/pageToolbarItems) and
+[`articleToolbarItems`](/documentation/PSReader/ReaderConfiguration/articleToolbarItems). Each bar shows only the kinds it supports;
+see [Navigation Bar Buttons](/documentation/PSReader/Customizing-the-Reader-Screen#Navigation-Bar-Buttons).
+
 ### Splash Screen
 
 [`ReaderSplashConfiguration`](/documentation/PSReader/ReaderSplashConfiguration)
@@ -343,6 +433,12 @@ Configuration object used to customize the appearance of the reader content brow
 Configuration object for customizing the splash screen displayed when opening
 a published edition. The splash screen provides visual feedback during content
 loading transitions, displaying the edition’s thumbnail, name, date, loading status.
+
+### Closing an Article
+
+[`ArticleCloseDestination`](/documentation/PSReader/ArticleCloseDestination)
+
+Where closing an article returns the reader.
 
 ### Settings Menu
 

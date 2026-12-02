@@ -33,7 +33,7 @@ globalConfig.audioDelegate = DefaultTextToSpeechProvider(
 Every prebuilt reader then has the listen button, whether the carousel
 opened the reader or one of your own screens did.
 
-![The text-to-speech overlay reading an article aloud.](images/com.pagesuite.PSReader/tts-overlay~dark@2x.png)
+![The text-to-speech overlay reading an article aloud.](images/com.pagesuite.PSReader/tts-overlay@2x.png)
 
 The provider offers audio on pages that carry exactly one article in
 [`articles`](/documentation/PSReader/PSEPage/articles), as an article page does, and reads that article.
@@ -304,7 +304,7 @@ own. When the prebuilt reader presents the overlay as a popover,
 [`viewWillAppear(_:)`](/documentation/PSReader/AudioOverlay/viewWillAppear(_:)) and [`viewWillDisappear(_:)`](/documentation/PSReader/AudioOverlay/viewWillDisappear(_:))
 highlight its listen button, so call `super` if you override them.
 
-![A persistent audio banner shown with the reader.](images/com.pagesuite.PSReader/tts-banner@2x.png)
+![A persistent audio banner shown with the reader.](images/com.pagesuite.PSReader/tts-banner~dark@2x.png)
 
 A banner’s [`isFloating`](/documentation/PSReader/AudioBannerViewController/isFloating) decides where it sits:
 

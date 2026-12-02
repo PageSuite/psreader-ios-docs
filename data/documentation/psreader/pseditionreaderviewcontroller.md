@@ -224,6 +224,25 @@ Decides between single-page and double-page presentation.
 How PDF pages fit the viewport: width-filling (scroll vertically to
 read) or whole-page. Applies to current and future pages.
 
+### Formatting Article Dates
+
+[`articleDateFormat`](/documentation/PSReader/PSEditionReaderViewController/articleDateFormat)
+
+The format of the article dates that templated pages show in place of
+the `{{{Articles.FormattedDate.N}}}` placeholder.
+
+### Theme Fonts in Templates
+
+[`primaryFontFamilyName`](/documentation/PSReader/PSEditionReaderViewController/primaryFontFamilyName)
+
+The font family name templated pages get in place of the
+`{{{Theme.PrimaryFont}}}` placeholder, such as `"Merriweather"`.
+
+[`secondaryFontFamilyName`](/documentation/PSReader/PSEditionReaderViewController/secondaryFontFamilyName)
+
+The font family name templated pages get in place of the
+`{{{Theme.SecondaryFont}}}` placeholder.
+
 ### Collapsing Chrome
 
 [`scrollCollapseController`](/documentation/PSReader/PSEditionReaderViewController/scrollCollapseController)

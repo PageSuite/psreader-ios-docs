@@ -115,3 +115,70 @@ closed.
 The text-to-speech button in an article’s navigation bar while the
 text-to-speech controls are open.
 
+[`LegacyImageResourceName.exitFullScreen`](/documentation/PSReader/LegacyImageResourceName/exitFullScreen)
+
+The button that leaves full screen and shows the navigation bars
+again.
+
+### Text Size and Text-to-Speech Controls
+
+[`LegacyImageResourceName.textSizeSmaller`](/documentation/PSReader/LegacyImageResourceName/textSizeSmaller)
+
+The small-text end of the text size slider.
+
+[`LegacyImageResourceName.textSizeLarger`](/documentation/PSReader/LegacyImageResourceName/textSizeLarger)
+
+The large-text end of the text size slider.
+
+[`LegacyImageResourceName.textToSpeechPlay`](/documentation/PSReader/LegacyImageResourceName/textToSpeechPlay)
+
+The play button of the text-to-speech controls.
+
+[`LegacyImageResourceName.textToSpeechPause`](/documentation/PSReader/LegacyImageResourceName/textToSpeechPause)
+
+The pause button of the text-to-speech controls.
+
+[`LegacyImageResourceName.textToSpeechDownload`](/documentation/PSReader/LegacyImageResourceName/textToSpeechDownload)
+
+The download button of the text-to-speech controls.
+
+[`LegacyImageResourceName.textToSpeechDelete`](/documentation/PSReader/LegacyImageResourceName/textToSpeechDelete)
+
+The delete-download button of the text-to-speech controls.
+
+### Bottom Navigation Bar and Page Browser
+
+[`LegacyImageResourceName.nextPage`](/documentation/PSReader/LegacyImageResourceName/nextPage)
+
+The next-page arrow in the bottom navigation bar.
+
+[`LegacyImageResourceName.previousPage`](/documentation/PSReader/LegacyImageResourceName/previousPage)
+
+The previous-page arrow in the bottom navigation bar.
+
+[`LegacyImageResourceName.frontPage`](/documentation/PSReader/LegacyImageResourceName/frontPage)
+
+The front page button of the page browser.
+
+[`LegacyImageResourceName.backPage`](/documentation/PSReader/LegacyImageResourceName/backPage)
+
+The back page button of the page browser.
+
+[`LegacyImageResourceName.deleteArticle`](/documentation/PSReader/LegacyImageResourceName/deleteArticle)
+
+The delete button on a bookmarked article in the page browser.
+
+### Web Pages
+
+[`LegacyImageResourceName.webClose`](/documentation/PSReader/LegacyImageResourceName/webClose)
+
+The close button of a web page opened from an article.
+
+[`LegacyImageResourceName.webBack`](/documentation/PSReader/LegacyImageResourceName/webBack)
+
+The back button of a web page opened from an article.
+
+[`LegacyImageResourceName.webForward`](/documentation/PSReader/LegacyImageResourceName/webForward)
+
+The forward button of a web page opened from an article.
+

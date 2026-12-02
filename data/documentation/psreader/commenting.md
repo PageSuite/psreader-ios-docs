@@ -37,7 +37,7 @@ globalConfig.commentingDelegate = DefaultCommentingProvider(
 )
 ```
 
-![An article page with its comment button and tooltip, with callouts for each.](images/com.pagesuite.PSReader/commenting-button-annotated@2x.png)
+![An article page with its comment button and tooltip, with callouts for each.](images/com.pagesuite.PSReader/commenting-button-annotated~dark@2x.png)
 
 Every edition a prebuilt reader opens then shows commenting, whether
 the carousel opened it or one of your own screens did:

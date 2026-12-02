@@ -44,11 +44,11 @@ system “feed”, its old name; see [Historic API Names](/documentation/PSReade
 
 
 
-![The reader showing a classic PDF edition on the current system.](images/com.pagesuite.PSReader/reader-classic-pdf~dark@2x.png)
+![The reader showing a classic PDF edition on the current system.](images/com.pagesuite.PSReader/reader-classic-pdf@2x.png)
 
 
 
-![The reader showing a responsive edition's templated page.](images/com.pagesuite.PSReader/reader-responsive~dark@2x.png)
+![The reader showing a responsive edition's templated page.](images/com.pagesuite.PSReader/reader-responsive@2x.png)
 
 ## Telling Which System a Publication Is On
 
@@ -102,12 +102,12 @@ callout marked “Replica”. The differences, in short:
   editions on the current system only. Replica editions open from the
   carousel and the prebuilt screens. See
   <doc://com.pagesuite.PSReader/documentation/PSReader/Presenting-the-Prebuilt-Reader>.
-- **The reader.** Replica editions open in the legacy replica reader,
-  configured through ``doc://com.pagesuite.PSReader/documentation/PSReader/LegacyReaderConfiguration``, or in the reader that
-  editions on the current system use.
-  ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/useLegacyReplicaReader`` chooses; it defaults to
-  the legacy reader for now and will default to the modern reader in a
-  future release. See <doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen>.
+- **The reader.** Replica editions open in the modern replica reader,
+  which shares the navigation bar, settings menu, and delegates of the
+  reader for editions on the current system. Set
+  ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/useLegacyReplicaReader`` to `true` to open them in
+  the legacy replica reader instead, configured through
+  ``doc://com.pagesuite.PSReader/documentation/PSReader/LegacyReaderConfiguration``. See <doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen>.
 - **Delegates.** The paywall, share, and audio delegates have methods for
   replica editions:
   ``doc://com.pagesuite.PSReader/documentation/PSReader/PaywallDelegate/paywallViewControllerForAction(openReplicaEdition:)``,

@@ -21,7 +21,8 @@
 
 # ImageResourceName.deleteData
 
-Delete icon used for clearing edition data in the settings menu.
+Delete icon used for clearing edition data in the settings menu and
+in the download animation.
 
 ```
 case deleteData

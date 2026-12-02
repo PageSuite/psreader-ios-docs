@@ -29,7 +29,7 @@ var useLegacyReplicaReader: Bool
 
 ## Discussion
 
-Defaults to `true`. Will default to `false` in a future release.
+Defaults to `false`.
 
 > Important: The modern reader is the recommended implementation. The legacy
 > reader will be removed in a future major release.

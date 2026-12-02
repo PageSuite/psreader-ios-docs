@@ -51,7 +51,7 @@ let carousel = CarouselViewController(
 
 **iPad:**
 
-![The carousel showing a dynamic archive: the section ribbon, subsection pills, and a grid of edition covers, with callouts for the ribbons and header.](images/com.pagesuite.PSReader/carousel-dynamic-archive-ipad-annotated@2x.png)
+![The carousel showing a dynamic archive: the section ribbon, subsection pills, and a grid of edition covers, with callouts for the ribbons and header.](images/com.pagesuite.PSReader/carousel-dynamic-archive-ipad-annotated~dark@2x.png)
 
 The fonts and brand color style every screen the carousel shows; see
 [Theming](/documentation/PSReader/Theming). The carousel relies on the call to
@@ -140,7 +140,7 @@ PageSuite and builds the section from it:
 
 **iPad:**
 
-![An edition archive with its date picker open on a month.](images/com.pagesuite.PSReader/archive-date-picker-ipad~dark@2x.png)
+![An edition archive with its date picker open on a month.](images/com.pagesuite.PSReader/archive-date-picker-ipad@2x.png)
 
 The configuration reaches the rest of the carousel too. Every reader the
 carousel opens, from bookmarks, downloads, and search included, gets its

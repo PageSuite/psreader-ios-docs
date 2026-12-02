@@ -107,9 +107,9 @@ Return `nil` for a video you can’t play: the gallery shows the poster
 image and an error alert instead. Without a [`MediaDelegate`](/documentation/PSReader/MediaDelegate), every video
 behaves that way.
 
-> Replica: Replica editions open in the legacy replica reader, which
-> doesn’t call ``doc://com.pagesuite.PSReader/documentation/PSReader/MediaDelegate``. Neither videos nor custom hotspot
-> overlays apply to them.
+> Replica: Neither replica reader, modern or legacy, calls
+> ``doc://com.pagesuite.PSReader/documentation/PSReader/MediaDelegate``. Videos and custom hotspot overlays don’t apply to
+> replica editions.
 
 ## Custom Hotspot Overlays
 
@@ -119,7 +119,7 @@ By default, the reader covers `link` hotspots with a
 of any other type, video hotspots included, get no overlay and do nothing
 when tapped.
 
-![A PDF page in the prebuilt reader with its five article hotspots highlighted, and callouts naming the page's media objects and the article overlay. The highlights are for illustration; these hotspots have no visible background or border.](images/com.pagesuite.PSReader/media-pdf-hotspots-annotated@2x.png)
+![A PDF page in the prebuilt reader with its five article hotspots highlighted, and callouts naming the page's media objects and the article overlay. The highlights are for illustration; these hotspots have no visible background or border.](images/com.pagesuite.PSReader/media-pdf-hotspots-annotated~dark@2x.png)
 
 Subclass [`PSEMediaOverlay`](/documentation/PSReader/PSEMediaOverlay) to handle another type or to change the look.
 The base initializer applies the hotspot’s background and border, the
@@ -243,8 +243,9 @@ reader observes it while it’s visible and presents the URL. Your
 app can observe it too, for analytics say, but shouldn’t present anything,
 since the reader already does.
 
-> Replica: Replica editions open in the legacy replica reader, which
-> handles their links itself; the table above doesn’t apply to them.
+> Replica: The replica readers, modern and legacy, handle replica
+> editions’ links themselves; neither the table nor the notification
+> above applies to them.
 
 ## Topics
 

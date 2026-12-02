@@ -29,7 +29,7 @@ let globalConfig = GlobalConfiguration(
 )
 ```
 
-![The prebuilt UI with callouts showing where the fonts, brand color, and label configurations apply.](images/com.pagesuite.PSReader/theming-overview-annotated~dark@2x.png)
+![The prebuilt UI with callouts showing where the fonts, brand color, and label configurations apply.](images/com.pagesuite.PSReader/theming-overview-annotated@2x.png)
 
 Set these first, then adjust single screens through their own
 configurations. Each configuration copies its starting values from the

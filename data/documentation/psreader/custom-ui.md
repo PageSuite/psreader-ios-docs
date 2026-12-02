@@ -43,7 +43,7 @@ present(navigationController, animated: true)
 `ReaderScreenViewController` is the reader screen that
 [Hosting the Reader](/documentation/PSReader/Hosting-the-Reader) builds, and every guide below adds to it.
 
-![The sample's custom reader showing a classic PDF page with the app's own title, page label, and bookmark and download buttons.](images/com.pagesuite.PSReader/sample-custom-reader~dark@2x.png)
+![The sample's custom reader showing a classic PDF page with the app's own title, page label, and bookmark and download buttons.](images/com.pagesuite.PSReader/sample-custom-reader@2x.png)
 
 ## Building Your Reader
 

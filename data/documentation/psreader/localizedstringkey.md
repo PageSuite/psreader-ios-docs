@@ -103,6 +103,11 @@ Default value: `"Double page mode"`.
 Show content browser on first load toggle label.
 Default value: `"Show content browser on first load"`
 
+[`LocalizedStringKey.openOnLastViewedPage`](/documentation/PSReader/LocalizedStringKey/openOnLastViewedPage)
+
+Open editions on last viewed page toggle label.
+Default value: `"Open editions on last viewed page"`
+
 ### Data Settings
 
 [`LocalizedStringKey.settingsDataSection`](/documentation/PSReader/LocalizedStringKey/settingsDataSection)
@@ -647,4 +652,46 @@ Default value: `"Error Loading Edition"`.
 
 Generic message for alert on error opening replica edition.
 Default value: `"We were unable to load the edition. Please try again later."`.
+
+### Article Dates
+
+[`LocalizedStringKey.timestampJustNow`](/documentation/PSReader/LocalizedStringKey/timestampJustNow)
+
+Article date shown in place of relative time when the article is under a minute old.
+Default value: `"Just now"`
+
+[`LocalizedStringKey.timestampAgo`](/documentation/PSReader/LocalizedStringKey/timestampAgo)
+
+The word after the unit in an article’s relative date, as in “2 hrs ago”.
+Default value: `"ago"`
+
+[`LocalizedStringKey.timestampMinute`](/documentation/PSReader/LocalizedStringKey/timestampMinute)
+
+Singular minute unit in an article’s relative date, as in “1 min ago”.
+Default value: `"min"`
+
+[`LocalizedStringKey.timestampMinutes`](/documentation/PSReader/LocalizedStringKey/timestampMinutes)
+
+Plural minute unit in an article’s relative date, as in “2 mins ago”.
+Default value: `"mins"`
+
+[`LocalizedStringKey.timestampHour`](/documentation/PSReader/LocalizedStringKey/timestampHour)
+
+Singular hour unit in an article’s relative date, as in “1 hr ago”.
+Default value: `"hr"`
+
+[`LocalizedStringKey.timestampHours`](/documentation/PSReader/LocalizedStringKey/timestampHours)
+
+Plural hour unit in an article’s relative date, as in “2 hrs ago”.
+Default value: `"hrs"`
+
+[`LocalizedStringKey.timestampDay`](/documentation/PSReader/LocalizedStringKey/timestampDay)
+
+Singular day unit in an article’s relative date, as in “1 day ago”.
+Default value: `"day"`
+
+[`LocalizedStringKey.timestampDays`](/documentation/PSReader/LocalizedStringKey/timestampDays)
+
+Plural day unit in an article’s relative date, as in “2 days ago”.
+Default value: `"days"`
 

@@ -278,7 +278,12 @@ changing it. For covers, errors, and listing one month at a time, see
 ## Choosing the Opening Page
 
 Without an opening page, the reader reopens each edition on the page last
-viewed on this device, or on the first page the first time. Pass an
+viewed on this device, or on the first page the first time. Users can turn
+this off with the open editions on last viewed page row in the reader’s
+settings menu;
+[The Settings Menu](/documentation/PSReader/Customizing-the-Reader-Screen#The-Settings-Menu) shows how to hide
+the row or change its default. The page last viewed is saved either way,
+so turning the row back on resumes each edition. Pass an
 [`FeedReaderViewController.OpeningPage`](/documentation/PSReader/FeedReaderViewController/OpeningPage) to choose the page instead; it
 overrides the saved one:
 
@@ -298,7 +303,8 @@ section.
 
 ### Adding a Continue Reading Button
 
-The reader already resumes each edition where the user left it. For a
+The reader already resumes each edition where the user left it, unless
+the user turns off open editions on last viewed page. For a
 “Continue reading” button, remember which edition the user last viewed.
 The prebuilt UI’s analytics events report every page view:
 

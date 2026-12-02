@@ -21,7 +21,8 @@
 
 # ImageResourceName.bookmarked
 
-Active bookmark icon indicating the current page is bookmarked.
+Active bookmark icon indicating the current page is bookmarked, also
+used for the remove-bookmark buttons in the bookmarks list.
 
 ```
 case bookmarked

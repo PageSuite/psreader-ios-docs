@@ -24,6 +24,46 @@ PSReader SDK release.
 > major version bump. We recommend pinning to a specific version and reviewing
 > this change log before upgrading.
 
+## v26.10.0
+
+- Replica editions now open in the modern replica reader.
+  **Behavior change:** To keep the legacy replica reader, set
+  ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/useLegacyReplicaReader`` to `true`.
+  See: <doc://com.pagesuite.PSReader/documentation/PSReader/Edition-Platforms>.
+- Added an “Open editions on last viewed page” setting to Reader Settings.
+  See: ``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration/isOpenOnLastViewedPageEnabled``.
+- Added an option to close articles back to the page the reader started
+  on, even after swiping between articles.
+  See: <doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen#Closing-an-Article>.
+- Added configurable navigation bars: choose, reorder and hide buttons,
+  and change their icons.
+  See: <doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen#Navigation-Bar-Buttons>.
+- Added a configurable settings menu: reorder and hide its built-in
+  options. See: <doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen#The-Settings-Menu>.
+- Added support for custom icons across the whole reader, including
+  full-color icons. See: ``doc://com.pagesuite.PSReader/documentation/PSReader/AssetDelegate``.
+- Added support for portal date formats in edition page templates.
+  See: <doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen#Article-Dates>.
+- Added support for portal theme fonts in edition page templates.
+  See: <doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen#Theme-Fonts-in-Templates>.
+- Added support for the page thumbnail widget in article templates.
+- Restyled the reader’s alerts.
+- Fixed the download prompt appearing for editions that are already
+  downloaded.
+- Fixed hyphenation and widgets in templates not working until the
+  edition was downloaded.
+- Fixed squashed article images in the content browser on phones in
+  landscape.
+- Fixed the settings menu jumpy animation issues.
+- Modern replica reader: Fixed closing a story opened from its
+  continuation page returning to the story’s first page.
+- Modern replica reader: Fixed tapping a page in the content browser in
+  double page mode opening the wrong page.
+
+> Note: This release introduces new localized string keys for the last
+> viewed page setting and article date wording, and new image resources
+> for the reader’s remaining built-in icons. See: <doc://com.pagesuite.PSReader/documentation/PSReader/Localization>.
+
 ## v26.9.0
 
 - Added support for iPhone Duo. The reader’s buttons move into the

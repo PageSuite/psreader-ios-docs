@@ -35,11 +35,11 @@ window.rootViewController = carousel
 
 **iPhone:**
 
-![The carousel showing a dynamic archive: the section ribbon, subsection pills, and a grid of edition covers.](images/com.pagesuite.PSReader/carousel-dynamic-archive@2x.png)
+![The carousel showing a dynamic archive: the section ribbon, subsection pills, and a grid of edition covers.](images/com.pagesuite.PSReader/carousel-dynamic-archive~dark@2x.png)
 
 **iPad:**
 
-![The carousel showing a dynamic archive: the section ribbon, subsection pills, and a grid of edition covers.](images/com.pagesuite.PSReader/carousel-dynamic-archive-ipad~dark@2x.png)
+![The carousel showing a dynamic archive: the section ribbon, subsection pills, and a grid of edition covers.](images/com.pagesuite.PSReader/carousel-dynamic-archive-ipad@2x.png)
 
 The shortcode loads your publications, their archives, and their reader
 settings from PageSuite. From there you configure rather than build:
@@ -126,6 +126,7 @@ with the guide that covers it.
 |``doc://com.pagesuite.PSReader/documentation/PSReader/SearchConfiguration``             |Search, in its own screen or in the reader                                                               |<doc://com.pagesuite.PSReader/documentation/PSReader/Search>                       |
 |``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration``             |The prebuilt reader screen and its parts                                                                 |<doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen>|
 |``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderNavigationBarConfiguration``|The reader’s navigation bar                                                                              |<doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen>|
+|``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderToolbarItem``               |A button of the reader’s navigation bars, in your order                                                  |<doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen>|
 |``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderBrowserConfiguration``      |The reader’s content browser                                                                             |<doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen>|
 |``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderSplashConfiguration``       |The splash screen shown while an edition loads                                                           |<doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen>|
 |``doc://com.pagesuite.PSReader/documentation/PSReader/SettingsConfiguration``           |The reader’s settings menu and its defaults                                                              |<doc://com.pagesuite.PSReader/documentation/PSReader/Customizing-the-Reader-Screen>|

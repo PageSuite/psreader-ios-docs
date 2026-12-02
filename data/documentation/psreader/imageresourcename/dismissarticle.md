@@ -21,7 +21,8 @@
 
 # ImageResourceName.dismissArticle
 
-Close button shown when dismissing an article popover back to the PDF page.
+Close button shown when dismissing an article popover back to the PDF
+page, and on the comments tooltip.
 
 ```
 case dismissArticle

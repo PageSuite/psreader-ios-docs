@@ -36,7 +36,7 @@ let globalConfig = GlobalConfiguration(
 )
 ```
 
-![The share sheet presented from the reader.](images/com.pagesuite.PSReader/share-sheet~dark@2x.png)
+![The share sheet presented from the reader.](images/com.pagesuite.PSReader/share-sheet@2x.png)
 
 The reader shows its share button only on pages the delegate can share.
 On a double-page spread it asks about the spread’s reference page, which
@@ -99,8 +99,8 @@ let webReaderOnly = ShareProvider(sharePolicy: .onlyWebReader(webProvider: webRe
 let noSharing = ShareProvider(sharePolicy: .disabled)
 ```
 
-> Replica: The legacy replica reader, which opens replica editions unless
-> ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/useLegacyReplicaReader`` is `false`, doesn’t use
+> Replica: The legacy replica reader, which opens replica editions when
+> ``doc://com.pagesuite.PSReader/documentation/PSReader/ReaderConfiguration/useLegacyReplicaReader`` is `true`, doesn’t use
 > the share delegate. It builds its share messages from
 > ``doc://com.pagesuite.PSReader/documentation/PSReader/LegacyReaderConfiguration/shareTemplater-swift.property``. In the
 > current reader, the providers share replica editions too:

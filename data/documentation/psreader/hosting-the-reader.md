@@ -371,6 +371,10 @@ though, so pass it if your app has a shortcode and uses any of them:
   supplies a base URL, and with the ad-stack scripts it lists. See
   <doc://com.pagesuite.PSReader/documentation/PSReader/Handling-Advert-Pages>.
 - **Widgets** the configuration adds to templated article pages.
+- **The article date format** templated pages show their articles’ dates
+  in, unless you set one yourself. See <doc://com.pagesuite.PSReader/documentation/PSReader/Hosting-the-Reader#Formatting-Article-Dates>.
+- **The theme fonts** templated pages can use, unless you name them
+  yourself. See <doc://com.pagesuite.PSReader/documentation/PSReader/Hosting-the-Reader#Using-Your-Fonts-in-Templates>.
 
 Give the screen a property for it:
 
@@ -722,6 +726,79 @@ only” preference, see
 reopen an edition where the user stopped reading, see
 [Resuming Where the User Left Off](/documentation/PSReader/Opening-an-Edition#Resuming-Where-the-User-Left-Off).
 
+## Formatting Article Dates
+
+A templated page can show the date each of its articles was created. The
+page’s template decides where, with the placeholder
+`{{{Articles.FormattedDate.N}}}`, where `N` is the article’s position on
+the page, starting at 1. You decide the format, with
+[`articleDateFormat`](/documentation/PSReader/PSEditionReaderViewController/articleDateFormat):
+
+```swift
+reader.articleDateFormat = "{DATE:d MMM yyyy}"
+reader.open(edition: source)
+```
+
+A format is plain text mixed with tokens:
+
+|Token                    |Renders                                                                                                                                                          |
+|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|`{DATE:pattern}`         |The date itself. `pattern` is a Unicode date pattern, as `DateFormatter.dateFormat` takes: `{DATE:d MMM yyyy}` gives “22 Sep 2026”, `{DATE:HH:mm}` gives “14:10”.|
+|`{TIME}` `{UNIT}` `{AGO}`|The time since the date, in whole minutes, hours, or days: `{TIME} {UNIT} {AGO}` gives “5 hrs ago”.                                                              |
+
+The two mix, and any other text is kept as written:
+`{TIME} {UNIT} {AGO} · {DATE:dd MMM}` gives “5 hrs ago · 22 Sep”. A
+format with any of the relative tokens shows “Just now” alone while the
+article is under a minute old.
+
+When you leave the property `nil` or empty, the reader uses the format in
+the app configuration you pass to `open`, which is the one chosen in the
+PageSuite portal. With neither, it shows the date in the locale’s medium
+style, such as “Sep 22, 2026” in US English. An article with no creation
+date shows no date.
+
+Dates render in the device’s time zone. Month and weekday names follow
+the app configuration’s default language, or the device’s language when
+the configuration names none or you pass no configuration.
+
+The format applies to pages loaded after you set it, so set it before
+opening the edition.
+
+The relative words, “Just now”, “ago”, and the units, come from
+[`LocalizationManager`](/documentation/PSReader/LocalizationManager), like the rest of the reader’s text.
+
+## Using Your Fonts in Templates
+
+A templated page can use your brand fonts. Its template names them with
+two placeholders, `{{{Theme.PrimaryFont}}}` and
+`{{{Theme.SecondaryFont}}}`, which the reader replaces with font family
+names. Set them with
+[`primaryFontFamilyName`](/documentation/PSReader/PSEditionReaderViewController/primaryFontFamilyName) and
+[`secondaryFontFamilyName`](/documentation/PSReader/PSEditionReaderViewController/secondaryFontFamilyName):
+
+```swift
+reader.primaryFontFamilyName = "Merriweather"
+reader.secondaryFontFamilyName = "Lato"
+reader.open(edition: source)
+```
+
+The reader writes each name into the page as you give it, with no quotes
+and no fallback fonts. The template supplies the CSS around the
+placeholder, such as
+`font-family: '{{{Theme.PrimaryFont}}}', Georgia, serif;`, and loads the
+font itself.
+
+When you leave a property `nil` or empty, the reader uses the matching
+font of the theme in the app configuration you pass to `open`, which is
+the one set in the PageSuite portal. With neither, the placeholder is
+replaced with nothing, and the template’s fallback fonts apply.
+
+These names are for page templates only. They don’t change the fonts of
+the reader’s own text or of your chrome.
+
+The names apply to pages loaded after you set them, so set them before
+opening the edition.
+
 ## Localizing the Reader’s Text
 
 Your chrome is your own to localize. Inside the pages, the reader draws
@@ -733,6 +810,9 @@ a little text of its own:
   article pages.
 - **The failed-page view**, “Failed to load page” and “Tap to retry”,
   over a page whose content didn’t load.
+- **Relative article dates**, “Just now” and “5 hrs ago”, when your
+  article date format uses the relative tokens; see
+  <doc://com.pagesuite.PSReader/documentation/PSReader/Hosting-the-Reader#Formatting-Article-Dates>.
 
 The reader takes these strings from [`LocalizationManager`](/documentation/PSReader/LocalizationManager), the same as
 the prebuilt UI, so a translation in your app’s `Localizable` strings, or

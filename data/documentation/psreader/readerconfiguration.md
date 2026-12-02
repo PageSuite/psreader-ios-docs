@@ -98,6 +98,15 @@ Liquid Glass policy applied to the reader interface.
 
 Configuration for the reader’s navigation bar, including fonts, colors, and item styling.
 
+[`pageToolbarItems`](/documentation/PSReader/ReaderConfiguration/pageToolbarItems)
+
+The buttons of the navigation bar over pages, in display order. `nil`, or a list naming
+none of the reader’s supported kinds, keeps the built-in buttons.
+
+[`articleToolbarItems`](/documentation/PSReader/ReaderConfiguration/articleToolbarItems)
+
+The buttons of the navigation bar over articles; see [`pageToolbarItems`](/documentation/PSReader/ReaderConfiguration/pageToolbarItems).
+
 [`onboarding`](/documentation/PSReader/ReaderConfiguration/onboarding)
 
 Configuration for the walkthrough that introduces the navigation bar
@@ -110,6 +119,10 @@ Configuration for the content browser used to navigate sections, pages, and arti
 [`splashScreen`](/documentation/PSReader/ReaderConfiguration/splashScreen)
 
 Configuration for the splash screen displayed during content loading transitions.
+
+[`articleCloseDestination`](/documentation/PSReader/ReaderConfiguration/articleCloseDestination)
+
+Where closing an article returns the reader.
 
 ### Settings Menu
 
@@ -160,6 +173,22 @@ Optional delegate handling navigation actions initiated from within the reader.
 [`baseURL`](/documentation/PSReader/ReaderConfiguration/baseURL)
 
 The base URL used when rendering HTML.
+
+[`articleDateFormat`](/documentation/PSReader/ReaderConfiguration/articleDateFormat)
+
+The format of the article dates that templated pages show in place of
+the `{{{Articles.FormattedDate.N}}}` placeholder, such as
+`{DATE:d MMM yyyy}` for “22 Sep 2026”.
+
+[`primaryFontFamilyName`](/documentation/PSReader/ReaderConfiguration/primaryFontFamilyName)
+
+The font family name templated pages get in place of the
+`{{{Theme.PrimaryFont}}}` placeholder, such as `"Merriweather"`.
+
+[`secondaryFontFamilyName`](/documentation/PSReader/ReaderConfiguration/secondaryFontFamilyName)
+
+The font family name templated pages get in place of the
+`{{{Theme.SecondaryFont}}}` placeholder.
 
 ### Replica Editions
 

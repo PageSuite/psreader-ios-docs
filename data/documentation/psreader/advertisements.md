@@ -74,7 +74,7 @@ edition, and embeds the view controller you return as a child below the
 pages. Return a new view controller from each call; every reader keeps its
 own.
 
-![The prebuilt reader on an edition's front page, with a placeholder banner from the app's advert delegate below the page.](images/com.pagesuite.PSReader/adverts-reader-banner~dark@2x.png)
+![The prebuilt reader on an edition's front page, with a placeholder banner from the app's advert delegate below the page.](images/com.pagesuite.PSReader/adverts-reader-banner@2x.png)
 
 Adopt [`AdvertViewController`](/documentation/PSReader/AdvertViewController) in a `UIViewController` subclass. The banner
 is as tall as its view’s Auto Layout constraints make it, so give the view

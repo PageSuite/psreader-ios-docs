@@ -92,7 +92,7 @@ let carousel = CarouselViewController(
 )
 ```
 
-![The sample's Prebuilt app showing the carousel with a publication's editions.](images/com.pagesuite.PSReader/sample-prebuilt-carousel@2x.png)
+![The sample's Prebuilt app showing the carousel with a publication's editions.](images/com.pagesuite.PSReader/sample-prebuilt-carousel~dark@2x.png)
 
 `.dynamicArchive` reads the archive’s layout from your app’s configuration
 at PageSuite, so your publications appear as its subsections
@@ -140,7 +140,7 @@ for publication in Sample.publications {
 }
 ```
 
-![The sample's own edition list, grouped by publication, which opens the prebuilt reader.](images/com.pagesuite.PSReader/sample-prebuilt-edition-list~dark@2x.png)
+![The sample's own edition list, grouped by publication, which opens the prebuilt reader.](images/com.pagesuite.PSReader/sample-prebuilt-edition-list@2x.png)
 
 Each [`PSEPublished`](/documentation/PSReader/PSEPublished) carries what a row shows: its `name`, its
 `datePublished`, and [`image`](/documentation/PSReader/PSEPublished/image), the URL of its cover. The
@@ -204,7 +204,7 @@ let editions = EditionListViewController { published, list in
 }
 ```
 
-![The sample's custom reader showing a classic PDF page with the app's own title, page label, and bookmark and download buttons.](images/com.pagesuite.PSReader/sample-custom-reader~dark@2x.png)
+![The sample's custom reader showing a classic PDF page with the app's own title, page label, and bookmark and download buttons.](images/com.pagesuite.PSReader/sample-custom-reader@2x.png)
 
 `ReaderScreenViewController` uses only the core SDK. A
 [`PSEditionReaderViewController`](/documentation/PSReader/PSEditionReaderViewController) draws the edition’s pages, and the app

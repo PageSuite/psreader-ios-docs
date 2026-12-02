@@ -57,7 +57,8 @@ Back/dismiss button styled for Liquid Glass navigation bars (iOS 26+).
 
 [`ImageResourceName.dismissArticle`](/documentation/PSReader/ImageResourceName/dismissArticle)
 
-Close button shown when dismissing an article popover back to the PDF page.
+Close button shown when dismissing an article popover back to the PDF
+page, and on the comments tooltip.
 
 [`ImageResourceName.contents`](/documentation/PSReader/ImageResourceName/contents)
 
@@ -91,7 +92,8 @@ Inactive bookmark icon indicating the current page is not bookmarked.
 
 [`ImageResourceName.bookmarked`](/documentation/PSReader/ImageResourceName/bookmarked)
 
-Active bookmark icon indicating the current page is bookmarked.
+Active bookmark icon indicating the current page is bookmarked, also
+used for the remove-bookmark buttons in the bookmarks list.
 
 [`ImageResourceName.settings`](/documentation/PSReader/ImageResourceName/settings)
 
@@ -105,7 +107,7 @@ Text size adjustment button in the reader navigation bar.
 
 [`ImageResourceName.search`](/documentation/PSReader/ImageResourceName/search)
 
-Search icon in the reader settings menu.
+Search icon in the reader settings menu and the search field.
 
 [`ImageResourceName.onboarding`](/documentation/PSReader/ImageResourceName/onboarding)
 
@@ -131,11 +133,12 @@ Data usage icon in the reader settings menu.
 [`ImageResourceName.download`](/documentation/PSReader/ImageResourceName/download)
 
 Download icon on the download rows of the reader’s Data Settings
-screen.
+screen and in the download animation.
 
 [`ImageResourceName.deleteData`](/documentation/PSReader/ImageResourceName/deleteData)
 
-Delete icon used for clearing edition data in the settings menu.
+Delete icon used for clearing edition data in the settings menu and
+in the download animation.
 
 ### Content Browser
 
@@ -170,4 +173,74 @@ Skip forward 15 seconds button in the audio playback overlay.
 [`ImageResourceName.calendar`](/documentation/PSReader/ImageResourceName/calendar)
 
 Calendar icon used in the archive date picker.
+
+[`ImageResourceName.dropdown`](/documentation/PSReader/ImageResourceName/dropdown)
+
+Dropdown chevron on the search publications button and the archive
+date picker.
+
+### Search and Bookmarks
+
+[`ImageResourceName.closeButton`](/documentation/PSReader/ImageResourceName/closeButton)
+
+Close button of the search screen and the edition splash screen.
+
+[`ImageResourceName.checkmark`](/documentation/PSReader/ImageResourceName/checkmark)
+
+Selected option in the bookmarks sort menu.
+
+[`ImageResourceName.trash`](/documentation/PSReader/ImageResourceName/trash)
+
+Delete-all option in the bookmarks menu.
+
+### Page Browser
+
+[`ImageResourceName.frontPage`](/documentation/PSReader/ImageResourceName/frontPage)
+
+Front page button of the page browser.
+
+[`ImageResourceName.backPage`](/documentation/PSReader/ImageResourceName/backPage)
+
+Back page button of the page browser.
+
+### Viewers and Sharing
+
+[`ImageResourceName.closeViewer`](/documentation/PSReader/ImageResourceName/closeViewer)
+
+Close button of the image gallery and of web pages opened from links.
+
+[`ImageResourceName.videoPlay`](/documentation/PSReader/ImageResourceName/videoPlay)
+
+Play overlay on videos in the image gallery.
+
+[`ImageResourceName.print`](/documentation/PSReader/ImageResourceName/print)
+
+Print row of the reader settings menu and the share sheet’s print
+action.
+
+[`ImageResourceName.disclosure`](/documentation/PSReader/ImageResourceName/disclosure)
+
+Disclosure chevron on the rows of the reader settings menu.
+
+### Loading Errors
+
+[`ImageResourceName.retry`](/documentation/PSReader/ImageResourceName/retry)
+
+Retry button when an edition fails to load.
+
+[`ImageResourceName.refresh`](/documentation/PSReader/ImageResourceName/refresh)
+
+Refresh image when an edition’s splash or a page fails to load.
+
+[`ImageResourceName.pageNotFound`](/documentation/PSReader/ImageResourceName/pageNotFound)
+
+Image shown when a page can’t be found.
+
+[`ImageResourceName.genericError`](/documentation/PSReader/ImageResourceName/genericError)
+
+Image shown for a general loading error.
+
+[`ImageResourceName.offline`](/documentation/PSReader/ImageResourceName/offline)
+
+Image shown when a loading error is caused by being offline.
 

@@ -22,7 +22,7 @@
 # ImageResourceName.download
 
 Download icon on the download rows of the reader’s Data Settings
-screen.
+screen and in the download animation.
 
 ```
 case download

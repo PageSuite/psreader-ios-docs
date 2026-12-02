@@ -74,6 +74,15 @@ Determines whether the show content browser on first load option appears in the 
 
 Indicates whether the content browser should show automatically on first load by default.
 
+[`isOpenOnLastViewedPageEnabled`](/documentation/PSReader/SettingsConfiguration/isOpenOnLastViewedPageEnabled)
+
+Determines whether the open editions on last viewed page option appears in the settings menu.
+
+[`openOnLastViewedPageDefault`](/documentation/PSReader/SettingsConfiguration/openOnLastViewedPageDefault)
+
+Indicates whether the reader reopens each edition on the page last
+viewed on this device by default.
+
 ### Data Settings
 
 [`isDownloadWhileReadingToggleEnabled`](/documentation/PSReader/SettingsConfiguration/isDownloadWhileReadingToggleEnabled)
@@ -100,6 +109,24 @@ Determines whether the clear edition data option appears in the data settings me
 [`isAutoDeleteEditionsEnabled`](/documentation/PSReader/SettingsConfiguration/isAutoDeleteEditionsEnabled)
 
 Determines whether the auto delete editions option appears in the data settings menu.
+
+### Built-In Rows
+
+[`SettingsConfiguration.BuiltInRow`](/documentation/PSReader/SettingsConfiguration/BuiltInRow)
+
+A built-in row of the settings menu or of its Reader Settings and Data Settings
+screens, for [`menuOrder`](/documentation/PSReader/SettingsConfiguration/menuOrder) and [`hiddenMenuItems`](/documentation/PSReader/SettingsConfiguration/hiddenMenuItems).
+
+[`menuOrder`](/documentation/PSReader/SettingsConfiguration/menuOrder)
+
+The built-in rows’ order on each screen: listed rows first, the rest after in the default
+order (`nil` keeps the default). It never adds a row the reader doesn’t offer, and
+[`additionalItems`](/documentation/PSReader/SettingsConfiguration/additionalItems) always come last.
+
+[`hiddenMenuItems`](/documentation/PSReader/SettingsConfiguration/hiddenMenuItems)
+
+Built-in rows to leave out. A screen whose rows are all hidden loses its menu row.
+Empty by default.
 
 ### Your Own Rows
 

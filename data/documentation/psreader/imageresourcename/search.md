@@ -21,7 +21,7 @@
 
 # ImageResourceName.search
 
-Search icon in the reader settings menu.
+Search icon in the reader settings menu and the search field.
 
 ```
 case search
